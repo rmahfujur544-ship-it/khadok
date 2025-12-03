@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Double Beef Burger",
+        "price": "Tk 250",
+        "image": "images/burger.png"
+    },
+    {
+        "id": 2,
+        "name": "Veggie Pizza",
+        "price": "Tk 999",
+        "image": "images/pizza.png"
+    },
+    {
+        "id": 3,
+        "name": "Fried Chicken",
+        "price": "Tk 499",
+        "image": "images/fried-chicken.png"
+    },
+    {
+        "id": 4,
+        "name": "Chicken Roll",
+        "price": "Tk 299",
+        "image": "images/chicken-roll.png"
+    },
+    {
+        "id": 5,
+        "name": "Sub Sandwich",
+        "price": "Tk 199",
+        "image": "images/sandwich.png"
+    },
+    {
+        "id": 6,
+        "name": "Chicken Lasagna",
+        "price": "Tk 350",
+        "image": "images/lasagna.png"
+    },
+    {
+        "id": 7,
+        "name": "Itallian Spaghetti",
+        "price": "Tk 299",
+        "image": "images/spaghetti.png"
+    },
+    {
+        "id": 8,
+        "name": "Spring Roll",
+        "price": "Tk 200",
+        "image": "images/spring-roll.png"
+    }
+]
